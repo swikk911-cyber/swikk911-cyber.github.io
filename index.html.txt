@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вова | AUTOSCAM24 — Пригон авто</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0b;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            color: #fff;
+        }
+
+        .card {
+            max-width: 700px;
+            width: 100%;
+            background: #141414;
+            border-radius: 32px;
+            padding: 40px 30px 35px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9);
+            text-align: center;
+            border: 1px solid #2a2a2a;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #1f1f1f;
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 13px;
+            color: #aaa;
+            letter-spacing: 1px;
+            margin-bottom: 18px;
+            border: 1px solid #2c2c2c;
+        }
+
+        h1 {
+            font-size: 38px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .highlight {
+            color: #f5c518;
+        }
+
+        .sub {
+            font-size: 20px;
+            font-weight: 300;
+            color: #ccc;
+            margin: 12px 0 18px;
+        }
+
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: #f5c518;
+            margin: 18px auto 20px;
+            border-radius: 10px;
+        }
+
+        .desc {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #b0b0b0;
+            margin-bottom: 28px;
+        }
+
+        .desc strong {
+            color: #fff;
+        }
+
+        .contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin: 20px 0 0;
+            text-align: left;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #1c1c1c;
+            padding: 14px 20px;
+            border-radius: 16px;
+            border: 1px solid #282828;
+            transition: 0.2s;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .contact-item:hover {
+            background: #262626;
+            border-color: #f5c518;
+        }
+
+        .contact-item .icon {
+            font-size: 22px;
+            width: 32px;
+            text-align: center;
+        }
+
+        .contact-item .label {
+            font-size: 13px;
+            color: #888;
+            display: block;
+        }
+
+        .contact-item .value {
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #444;
+            border-top: 1px solid #222;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="badge">📍 Санкт-Петербург</div>
+
+    <h1>Вова <span class="highlight">|</span> AUTOSCAM24</h1>
+    <div class="sub">🏎️ Пригоню мечту из любой точки мира</div>
+    <div class="divider"></div>
+
+    <div class="desc">
+        <strong>Пригоняю автомобили и мотоциклы под ключ.</strong><br />
+        Найду вариант под твой бюджет и требования. Проверю, оформлю, пригоню.<br />
+        Работаю на результат.
+    </div>
+
+    <div class="contacts">
+
+        <a href="tel:+79995139651" class="contact-item">
+            <span class="icon">📞</span>
+            <span>
+                <span class="label">Телефон</span>
+                <span class="value">+7 (999) 513-96-51</span>
+            </span>
+        </a>
+
+        <a href="https://t.me/Vova_autoscam24" target="_blank" class="contact-item">
+            <span class="icon">✈️</span>
+            <span>
+                <span class="label">Telegram</span>
+                <span class="value">@Vova_autoscam24</span>
+            </span>
+        </a>
+
+        <a href="https://t.me/importgarage" target="_blank" class="contact-item">
+            <span class="icon">👥</span>
+            <span>
+                <span class="label">Группа</span>
+                <span class="value">t.me/importgarage</span>
+            </span>
+        </a>
+
+    </div>
+
+    <div class="footer">
+        Вова · AUTOSCAM24 · Работаю на результат
+    </div>
+
+</div>
+
+</body>
+</html>
